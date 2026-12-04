@@ -1,11 +1,14 @@
 # DS Connectors: the fake connectors (releases)
 
-This repository only carries **releases** (no source) of two plugins of the fake connectors for **DS Connectors**, a proof of concept to develop DS Core without a device. The plugins are listed by two stores, which read their versions from the releases here.
+This repository only carries **releases** (no source) of the plugins of the fake connectors for **DS Connectors**, a proof of concept to develop DS Core without a device. Each plugin provides one connector. The plugins are listed by two stores, which read their versions from the releases here.
 
-| Plugin | Connectors | Store | Tag of a release |
+| Plugin | Connector | Store | Tag of a release |
 | - | - | - | - |
-| `ds-fake-official` | CAD/CAM Connector (fake), PS NEO Connector (fake) | [DS Official](https://github.com/ds-majikxu/ds-connectors-store-official) | `ds-fake-official-v<version>` |
-| `ds-fake-partner` | Sidexis Uploader (fake) | [Partner plugins](https://github.com/ds-majikxu/ds-connectors-store-partner) | `ds-fake-partner-v<version>` |
+| `ds-fake-cadcam` | CAD/CAM Connector (fake) | [DS Official](https://github.com/ds-majikxu/ds-connectors-store-official) | `ds-fake-cadcam-v<version>` |
+| `ds-fake-psneo` | PS NEO Connector (fake) | [DS Official](https://github.com/ds-majikxu/ds-connectors-store-official) | `ds-fake-psneo-v<version>` |
+| `ds-fake-sidexis-beta` | Sidexis Uploader (fake) | [Beta plugins](https://github.com/ds-majikxu/ds-connectors-store-beta) | `ds-fake-sidexis-beta-v<version>` |
+
+The releases `ds-fake-official-v*` and `ds-fake-partner-v1.0.0` are of the earlier plugins `ds-fake-official` (two connectors) and `ds-fake-partner`. No store lists them any more.
 
 ## What a release has
 
